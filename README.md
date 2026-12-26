@@ -1,8 +1,7 @@
-# Hi, I'm an IT and network engineer 👋
+#IT and network engineer 👋
 
-I work on infrastructure, network security and systems administration. I started in IT in 2007, mostly in the public sector, and I founded HEXADOM, an IT company in Algeria.
-
-I'm now studying for an **MSc in Artificial Intelligence (Machine Learning)** at Liverpool John Moores University (LJMU).
+I worked over 18 years on infrastructure, network security and systems administration. I started in IT in 2007, mostly in the public sector, and I founded HEXADOM, an IT company in Algeria.
+I'm now switching to Artificial Intelligence.
 
 ## What I work with
 
@@ -23,7 +22,6 @@ I'm now studying for an **MSc in Artificial Intelligence (Machine Learning)** at
 
 ## Education
 
-- **2026–now:** MSc Artificial Intelligence (Machine Learning), LJMU, Liverpool, UK
 - **2001–2006:** Engineer of State Diploma in Computer Science, University of Guelma, Algeria
 
 ## Languages
